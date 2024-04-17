@@ -1,0 +1,14 @@
+¡Bienvenidos! Este espacio ha sido diseñado para ser el epicentro de la documentación y transparencia en nuestro equipo de trabajo.
+
+Aquí es donde queda registrado cada movimiento en nuestro proyecto hacia la consecución de los objetivos de cada Sprint. Esta práctica no sólo facilita un seguimiento detallado, sino que también promueve una colaboración efectiva entre todos los integrantes del equipo.
+
+
+
+
+Contribuciones:
+ 
+Este es  un resumen de las actividades más recientes llevadas a cabo por cada miembro de nuestro equipo. Cada entrada se encuentra enriquecida con enlaces directos a las fuentes de información pertinentes, permitiéndote mantenerte al día con los avances más relevantes del proyecto.
+
+Nuestra bitácora se actualiza de manera continua, ofreciendo un flujo constante de información sobre el progreso del proyecto. Nuestra orientación hacia la transparencia y la colaboración se reflejan en cada línea de este espacio, que desempeña un papel fundamental en la concreción de estos valores.
+
+ Con cada contribución, nos acercamos más a nuestros objetivos compartidos y a una colaboración aún más eficiente.
