@@ -3,6 +3,7 @@
 Aquí se podrán visualizar el contenido de las distintas ceremonias, tales como, Sprint Planning, Sprint Restrospective, Sprint Review, Daily.
 
 Beneficios de las Ceremonias Scrum en nuestro equipo de trabajo:
+
 •	1-Mejora la transparencia y la comunicación dentro del equipo.
 
 •	2-Permite una planificación flexible y adaptativa.
