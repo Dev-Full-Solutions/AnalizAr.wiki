@@ -1,0 +1,3 @@
+En el área de Testing nos enfocaremos en garantizar la calidad y accesibilidad de nuestra aplicación web de página única (SPA). Utilizaremos prácticas para validar la navegabilidad, la compatibilidad con lectores de pantalla y la funcionalidad a través de pruebas manuales y automatizadas con herramientas como Selenium. 
+
+Nuestro objetivo es proporcionar una experiencia óptima para todos los usuarios, independientemente de sus capacidades o dispositivos utilizados.
