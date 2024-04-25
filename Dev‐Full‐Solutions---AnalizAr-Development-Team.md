@@ -20,9 +20,29 @@ Perfíl ISPC: https://acceso.ispc.edu.ar/user/view.php?id=30&course=3455
 ## Development Team
 
 * Donamaría, Julián
+
+***
+
 * Morales, Aníbal E.
+
+***
+
 * Morales, Christopher
+
+***
+
 * Peralta, Katerinne F.
+
+***
+
 * Ponce de Leon, Diego A.
+
+***
+
 * Velázquez, Noemí A.
+
+***
+
 * Zalazar, María N.
+* Perfil de usuario: https://github.com/NoeCoast
+* Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Noemi-Zalazar
