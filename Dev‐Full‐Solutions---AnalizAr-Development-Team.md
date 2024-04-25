@@ -33,6 +33,10 @@ Perfíl ISPC para Rúbricas: ispc.proyectointegradorweb@gmail.com
 
 * Peralta, Katerinne F.
 
+ Perfil de usuario: https://github.com/KaterinnePeralta
+
+ Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Katerinne-Peralta
+
 ***
 
 * Ponce de Leon, Diego A.
