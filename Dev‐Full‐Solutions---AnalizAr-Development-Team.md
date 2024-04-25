@@ -1,17 +1,23 @@
-Este es nuestro equipo de trabajo
+Hola a todos, es un placer presentarles a continuación nuestro equipo de desarrollo **AnalizAr Development Team**.
 
-**Product Owner:**
+## Product Owner
 
-ISPC
+Profesora: Viviana Guillen
+
+ISPC Instituto Superior Politécnico Córdoba
+
+Perfíl ISPC: https://acceso.ispc.edu.ar/user/view.php?id=30&course=3455
 
 
-**Scrum Master:**
+## Scrum Master
 
 * Pozzo, Carlos Daniel
+
   Perfil de usuario: https://github.com/danielpozzo
+
   Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Daniel-Pozzo
 
-**Development Team:**
+## Development Team
 
 * Donamaría, Julián
 * Morales, Aníbal E.
