@@ -6,7 +6,7 @@ Profesora: Viviana Guillen
 
 ISPC Instituto Superior Politécnico Córdoba
 
-Perfíl ISPC: https://acceso.ispc.edu.ar/user/view.php?id=30&course=3455
+Perfíl ISPC para Rúbricas: ispc.proyectointegradorweb@gmail.com
 
 
 ## Scrum Master
