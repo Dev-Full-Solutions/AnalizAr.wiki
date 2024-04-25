@@ -7,9 +7,9 @@ ISPC
 
 **Scrum Master:**
 
-* Pozzo, Carlos D.
-
-
+* Pozzo, Carlos Daniel
+  Perfil de usuario: https://github.com/danielpozzo
+  Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Daniel-Pozzo
 
 **Development Team:**
 
