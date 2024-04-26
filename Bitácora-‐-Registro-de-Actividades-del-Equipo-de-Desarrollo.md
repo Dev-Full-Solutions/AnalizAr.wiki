@@ -12,3 +12,85 @@ Este es  un resumen de las actividades más recientes llevadas a cabo por cada m
 Nuestra bitácora se actualiza de manera continua, ofreciendo un flujo constante de información sobre el progreso del proyecto. Nuestra orientación hacia la transparencia y la colaboración se reflejan en cada línea de este espacio, que desempeña un papel fundamental en la concreción de estos valores.
 
  Con cada contribución, nos acercamos más a nuestros objetivos compartidos y a una colaboración aún más eficiente.
+
+
+***
+
+Contribuciones 
+* Sprint 0 
+* Semana 1
+
+***
+* Donamaría, Julián
+* Contribución: 
+***
+* Morales, Aníbal E.
+* Contribución:
+* Link:
+***
+* Morales, Christopher
+* Contribución: 
+* Link:
+***
+* Peralta, Katerinne F.
+* Contribución: 
+* Link:
+***
+* Ponce de León, Diego A.
+* Contribución:  
+* Link:
+***
+* Pozzo, Carlos D.
+* Contribución: 
+* Link: 
+***
+* Velázquez, Noemí A.
+* Contribución: 
+* Link:
+***
+* Zalazar, María N.
+* Contribución: 
+***
+
+
+***
+
+***
+
+
+Contribuciones 
+* Sprint 0 
+* Semana 2
+
+***
+* Donamaría, Julián
+* Contribución: 
+***
+* Morales, Aníbal E.
+* Contribución:
+* Link:
+***
+* Morales, Christopher
+* Contribución: 
+* Link:
+***
+* Peralta, Katerinne F.
+* Contribución: 
+* Link:
+***
+* Ponce de León, Diego A.
+* Contribución:  
+* Link:
+***
+* Pozzo, Carlos D.
+* Contribución: 
+* Link: 
+***
+* Velázquez, Noemí A.
+* Contribución: 
+* Link:
+***
+* Zalazar, María N.
+* Contribución: 
+***
+
