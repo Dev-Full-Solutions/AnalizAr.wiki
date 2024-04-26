@@ -45,6 +45,10 @@ Perfíl ISPC para Rúbricas: ispc.proyectointegradorweb@gmail.com
 
 * Ponce de Leon, Diego A.
 
+ Perfil de usuario: https://github.com/DiegolPl
+
+ Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Diego-Ponce
+
 ***
 
 * Velázquez, Noemí A.
