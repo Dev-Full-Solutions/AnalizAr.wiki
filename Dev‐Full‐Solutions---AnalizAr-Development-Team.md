@@ -25,6 +25,10 @@ Perfíl ISPC para Rúbricas: ispc.proyectointegradorweb@gmail.com
 
 * Morales, Aníbal E.
 
+  Perfil de Usuario: https://github.com/anibal-morales
+
+  Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Anibal-Morales
+
 ***
 
 * Morales, Christopher
