@@ -8,3 +8,11 @@ AnalizAr: estado de situacion no funcional.side
 https://drive.google.com/file/d/1MUerYig-kRccWvygOVuA2cu-7w6BO5Jl/view?usp=sharing
 
 ***
+
+Informe de Testeo Básico de SPA con Selenium
+
+https://docs.google.com/document/d/1oH5wzu5-Jm6mfFr75zaDxDnjeLCIjuVI/edit?usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
+
+
+***
+
