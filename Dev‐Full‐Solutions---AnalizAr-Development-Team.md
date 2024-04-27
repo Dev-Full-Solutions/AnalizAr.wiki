@@ -23,6 +23,8 @@ Perfíl ISPC para Rúbricas: ispc.proyectointegradorweb@gmail.com
 
   Perfil de Usuario: https://github.com/todotirreno
 
+  Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Julian-Donamaria
+
 ***
 
 * Morales, Aníbal E.
