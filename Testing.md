@@ -16,3 +16,11 @@ https://docs.google.com/document/d/1oH5wzu5-Jm6mfFr75zaDxDnjeLCIjuVI/edit?usp=sh
 
 ***
 
+Guía de Buenas Prácticas de Testing
+
+https://docs.google.com/document/d/1RQve55uQr7e1MyYoGnhJ-fgC9stXUtun/edit?usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
+
+
+***
+
+
