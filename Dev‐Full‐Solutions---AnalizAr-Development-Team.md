@@ -21,6 +21,8 @@ Perfíl ISPC para Rúbricas: ispc.proyectointegradorweb@gmail.com
 
 * Donamaría, Julián
 
+  Perfil de Usuario: https://github.com/todotirreno
+
 ***
 
 * Morales, Aníbal E.
