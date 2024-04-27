@@ -49,6 +49,7 @@ Desarrollaremos las siguientes mejoras:
 ## Retrospectiva Sprint 0
 
 **Fecha**:  28/04/2024
+
 https://ideaboardz.com/for/Retrospectiva%20Sprint%200/5266974
 
 ## Sprint Planning 1 
