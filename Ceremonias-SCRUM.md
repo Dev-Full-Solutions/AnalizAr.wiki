@@ -14,7 +14,7 @@ Beneficios de las Ceremonias Scrum en nuestro equipo de trabajo:
 
 A continuación se mostraran en detalle las distintas Ceremonias.
 
-## Sprint Planning 0 
+## Planning Sprint 0 
 
 **Fecha**:  12/04/2024 -
 **Horario**:  21:00 hs -
@@ -34,7 +34,7 @@ Finalmente explicitaremos las mejoras a desarrollar tanto para nuestra aplicaci�
 
 Desarrollaremos las siguientes mejoras:
 
-* Funcionalidad de accesibilidad para personas con visibilidad reducida.
+* Funcionalidad de accesibilidad para personas con problemas de visión según el estandar WCAG 2.0.
 * Incorporar un botón para la descarga de la apk de nuestra aplicación móvil.
 * Autenticación de usuarios con Firebase.
 
@@ -42,15 +42,38 @@ Desarrollaremos las siguientes mejoras:
 
 Desarrollaremos las siguientes mejoras:
 
-* ???.
+* Ampliar la funcionalidad de accesibilidad para personas con problemas de audición según el estandar WCAG 2.0.
 * Incorporar un enlace para que el usuario pueda acceder a nuestra aplicación web.
-* ???.
+* Mejorar la navegabilidad entre las activities y añadir la activity testimonios de usuarios.
 
-## Retrospectiva Sprint 0
+Enlace a la ceremonia: https://docs.google.com/document/d/1x6r-z2G-oo6mxndgflZa1OFjA_qu2dSS8Q9RSxq30d0/edit?usp=drive_link
+
+
+## Daily's Sprint 0
+
+Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
+Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+
+Enlace al documento: (...)
+
+
+## Review Sprint 0
+
+**Fecha**:  xx/xx/2024
+
+(Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo).
+
+
+## Retrospective Sprint 0
 
 **Fecha**:  28/04/2024
 
-https://ideaboardz.com/for/Retrospectiva%20Sprint%200/5266974
+Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
+Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+
+Enlace al documento: (...)
+
+
 
 ## Sprint Planning 1 
 
@@ -60,9 +83,32 @@ https://ideaboardz.com/for/Retrospectiva%20Sprint%200/5266974
 
 **TEMAS DESARROLLADOS**
 
+
+## Daily's Sprint 1
+
+Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
+Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+
+Enlace al documento: (...)
+
+
+## Review Sprint 1
+
+**Fecha**:  xx/xx/2024
+
+(Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo).
+
+
 ## Retrospectiva Sprint 1
 
 **Fecha**:  xx/xx/2024
+
+Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
+Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+
+Enlace al documento: (...)
+
+
 
 ## Sprint Planning 2
 
@@ -72,7 +118,26 @@ https://ideaboardz.com/for/Retrospectiva%20Sprint%200/5266974
 
 **TEMAS DESARROLLADOS**
 
+
+## Daily's Sprint 2
+
+Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
+Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+
+Enlace al documento: (...)
+
+
+## Review Sprint 2
+
+**Fecha**:  xx/xx/2024
+
+(Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo).
+
 ## Retrospectiva Sprint 2
 
 **Fecha**:  xx/xx/2024
 
+Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
+Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+
+Enlace al documento: (...)
