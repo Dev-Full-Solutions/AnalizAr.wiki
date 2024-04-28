@@ -41,7 +41,7 @@ Contribuciones
 * Link:
 ***
 * Pozzo, Carlos D.
-* Contribución: 
+* Contribución: Reorganización de los medios de comunicación del equipo para el presente proyecto. Reorganización de roles dentro del equipo de desarrollo. Consultas sobre disponibilidades horarias del equipo para organizar las diferentes ceremonias SCRUM.
 * Link: 
 ***
 * Velázquez, Noemí A.
