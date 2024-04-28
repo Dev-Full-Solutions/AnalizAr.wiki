@@ -83,8 +83,8 @@ Contribuciones
 * Link:
 ***
 * Pozzo, Carlos D.
-* Contribución: 
-* Link: 
+* Contribución: Durante esta semana creé el repositorio AnalizAr dentro de la organización Dev Full Solutions y lo compartí con el equipo para que puedan ir realizando su clonación, creación de ramas como desarrolladores, etc. Actualicé la conformación del Team dentro de la organización ya que Laura Rodriguez no continúa en el presente proyecto. Dentro del repositorio generé mi rama como desarrollador Dev Daniel Pozzo y las ramas develop y feature. Posteriormente cree la carpeta AnalizAr dentro de mi Drive personal de Google con la estructura inicial de carpetas para agrupar los contenidos en función de sus categorías de desarrollo. Programé las reuniones de Zoom para la realización de la ceremonia SCRUM Planning Sprint1. Finalmente investigué sobre las funcionalidades de ambas aplicaciones junto a Diego Ponce de León y sobre implementación de accesibilidad web y móvil para las mejoras de ambos proyectos.
+* Link: https://drive.google.com/drive/folders/1CIp1PRNUf7VTK9WXjWleznPwEPEAIURV?usp=drive_link
 ***
 * Velázquez, Noemí A.
 * Contribución: 
