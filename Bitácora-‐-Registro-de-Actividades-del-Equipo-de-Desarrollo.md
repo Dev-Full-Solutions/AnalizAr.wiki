@@ -33,7 +33,7 @@ Contribuciones
 * Link:
 ***
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Investigación sobre las mejoras que se podrían realizar en ambos proyectos. Comencé con el armado de posibles Issues. 
 * Link:
 ***
 * Ponce de León, Diego A.
@@ -75,7 +75,7 @@ Contribuciones
 * Link:
 ***
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Creación de apartados dentro del repositorio de GitHub, como ceremonias, IEEE830, colaboración en lo creado dentro del Readme. Realice carga de Issues. Me asigne Issues y las complete. Realice tareas dentro del documento IEEE830. Creación de la esquematización del sitio web.
 * Link:
 ***
 * Ponce de León, Diego A.
