@@ -91,6 +91,6 @@ Contribuciones
 * Link:
 ***
 * Zalazar, María N.
-* Contribución: 
+* Contribución: Contribución: Creé mi rama personal en el repositorio. Completé mis datos en el apartado de presentación del equipo. Me autoasigné y realicé tareas. Realicé el testeo básico de la SPA para evaluar las mejoras a realizar. Realicé el informe correspondiente al testeo. Realicé 4 casos de prueba del login de la SPA y registré ambos testeos con la herramienta Selenium. Actualicé el apartado de testing del equipo de desarrollo y la carpeta de testing en el Drive grupal con los documentos y archivos correspondientes.Avancé con las tareas autoasignadas, las pasé por las instancias del tablero y las cerré.
 ***
 
