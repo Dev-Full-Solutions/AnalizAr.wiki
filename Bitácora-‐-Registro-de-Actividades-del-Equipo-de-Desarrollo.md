@@ -37,7 +37,7 @@ Contribuciones
 * Link:
 ***
 * Ponce de León, Diego A.
-* Contribución:  
+* Contribución: Investigación sobre el estado actual del sitio web (SPA) y sobre hosting para base de datos 
 * Link:
 ***
 * Pozzo, Carlos D.
@@ -79,7 +79,7 @@ Contribuciones
 * Link:
 ***
 * Ponce de León, Diego A.
-* Contribución:  
+* Contribución: Colaboración y/o correcciones pequeñas en documentos creado por mis compañeros (IEEE, Wiki y README). Creación de rama personal de desarrollo.
 * Link:
 ***
 * Pozzo, Carlos D.
