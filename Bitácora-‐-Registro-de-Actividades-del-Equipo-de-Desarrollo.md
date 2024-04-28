@@ -49,7 +49,7 @@ Contribuciones
 * Link:
 ***
 * Zalazar, María N.
-* Contribución: 
+* Contribución: Colaboré en el armado de la estructura de la wiki: home, bitácora, testing. Así como en la creación del tablero Kanban. Realicé la documentación correspondiente a los casos de prueba a realizarse en la estructura inicial de la SPA para evaluar las mejoras a realizar. Trabajé de manera colaborativa con mis compañeros para la creación de issues, creación de labels y milestones, como así también en la actualización del README y el Drive general del equipo.
 ***
 
 
