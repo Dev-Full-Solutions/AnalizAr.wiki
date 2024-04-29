@@ -37,6 +37,10 @@ Perfíl ISPC para Rúbricas: ispc.proyectointegradorweb@gmail.com
 
 * Morales, Christopher
 
+  Perfil de Usuario: https://github.com/ChristMorales
+
+  Rama de desarrollo: https://github.com/Dev-Full-Solutions/AnalizAr/tree/Dev-Christopher-Morales
+
 ***
 
 * Peralta, Katerinne F.
