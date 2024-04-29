@@ -67,7 +67,8 @@ Contribuciones
 * Contribución: 
 ***
 * Morales, Aníbal E.
-* Contribución:
+* Contribución: Durante la semana clone y conecte el repositorio, hice mi presentacion como desarrollador en el apartado dispuesto para eso.
+A modo de investigacion, estuve averiguando como podemos testear la API que usaremos de manera efectiva y exhaustiva ya que Selenium no esta diseñado para este proposito. Por esto llegue a la conclusion que usar Postman seria una buena alternativa para desarrollo/testeo de la API correspondiente durante los siguientes Sprints.
 * Link:
 ***
 * Morales, Christopher
