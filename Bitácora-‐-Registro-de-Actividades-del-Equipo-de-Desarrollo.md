@@ -25,11 +25,11 @@ Contribuciones
 * Contribución: 
 ***
 * Morales, Aníbal E.
-* Contribución:
+* Contribución: 
 * Link:
 ***
 * Morales, Christopher
-* Contribución: 
+* Contribución: Investigue acerca de posibles mejoras incrementales en el producto.
 * Link:
 ***
 * Peralta, Katerinne F.
@@ -71,7 +71,7 @@ Contribuciones
 * Link:
 ***
 * Morales, Christopher
-* Contribución: 
+* Contribución: Actualice y modifique los archivos diagrama e-r, diagrama de clases y modelo relacional.
 * Link:
 ***
 * Peralta, Katerinne F.
