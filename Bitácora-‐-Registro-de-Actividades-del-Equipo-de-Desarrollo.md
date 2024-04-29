@@ -45,7 +45,7 @@ Contribuciones
 * Link: 
 ***
 * Velázquez, Noemí A.
-* Contribución: 
+* Contribución: Analisis de Diagrama de caso de uso
 * Link:
 ***
 * Zalazar, María N.
@@ -88,7 +88,7 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
 * Link: https://drive.google.com/drive/folders/1CIp1PRNUf7VTK9WXjWleznPwEPEAIURV?usp=drive_link
 ***
 * Velázquez, Noemí A.
-* Contribución: 
+* Contribución: Actualizacion de Diagrama de casos de uso
 * Link:
 ***
 * Zalazar, María N.
