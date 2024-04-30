@@ -16,7 +16,7 @@ Nuestra bitácora se actualiza de manera continua, ofreciendo un flujo constante
 
 ***
 
-Contribuciones 
+## Contribuciones 
 * Sprint 0 
 * Semana 1
 
