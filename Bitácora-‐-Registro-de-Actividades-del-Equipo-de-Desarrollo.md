@@ -64,7 +64,7 @@ Contribuciones
 
 ***
 * Donamaría, Julián
-* Contribución: 
+* Contribución: intenté instalar la app web.
 ***
 * Morales, Aníbal E.
 * Contribución: Durante la semana clone y conecte el repositorio, hice mi presentacion como desarrollador en el apartado dispuesto para eso.
