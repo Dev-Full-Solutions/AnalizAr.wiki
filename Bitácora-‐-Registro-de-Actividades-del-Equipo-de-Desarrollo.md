@@ -122,7 +122,11 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
 * Link:
 ***
 * Zalazar, María N.
-* Contribución: 
+* Contribución: Trabajé colaborativamente en el repositorio de GitHub manteniéndolo actualizado. Colaboré en la redacción de issues junto a mi compañera Katerinne Peralta, con quien seleccionamos las correspondientes para el presente Sprints y las cargamos en el tablero Kanban para que nuestros compañeros precedieran a autoasignárselas. Así como completamos labels faltantes.
+Tras investigar sobre accesibilidad, redacté un manual de estilo aplicable al desarrollo de la SPA y a las mejoras a realizar. https://docs.google.com/document/d/1R3Nb-7ZqmEhUbrmY-p61o-HwW1gBMQqx/edit
+Además, abrí un espacio en la wiki centrado en la accesibilidad. Desde allí, los interesados pueden acceder al manual de estilo y a otras investigaciones realizadas por el equipo.
+Asimismo, organicé la documentación para generar los casos de prueba correspondientes a este Sprint, eso nos permitirá comparar la evolución en el trabajo de desarrollo en relación al testeo básico realizado en el sprint inicial, y, testear el funcionamiento del registro y login, respectivamente.
+
 * Link:
 ***
 
