@@ -13,12 +13,8 @@ Nuestra bitácora se actualiza de manera continua, ofreciendo un flujo constante
 
  Con cada contribución, nos acercamos más a nuestros objetivos compartidos y a una colaboración aún más eficiente.
 
-
-***
-
-## Contribuciones 
-* Sprint 0 
-* Semana 1
+## Contribuciones Sprint 0
+### Semana 1
 
 ***
 * Donamaría, Julián
@@ -52,15 +48,7 @@ Nuestra bitácora se actualiza de manera continua, ofreciendo un flujo constante
 * Contribución: Colaboré en el armado de la estructura de la wiki: home, bitácora, testing. Así como en la creación del tablero Kanban. Realicé la documentación correspondiente a los casos de prueba a realizarse en la estructura inicial de la SPA para evaluar las mejoras a realizar. Trabajé de manera colaborativa con mis compañeros para la creación de issues, creación de labels y milestones, como así también en la actualización del README y el Drive general del equipo.
 ***
 
-
-***
-
-***
-
-
-Contribuciones 
-* Sprint 0 
-* Semana 2
+### Semana 2
 
 ***
 * Donamaría, Julián
@@ -95,11 +83,8 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
 * Contribución: Contribución: Creé mi rama personal en el repositorio. Completé mis datos en el apartado de presentación del equipo. Me autoasigné y realicé tareas. Realicé el testeo básico de la SPA para evaluar las mejoras a realizar. Realicé el informe correspondiente al testeo. Realicé 4 casos de prueba del login de la SPA y registré ambos testeos con la herramienta Selenium. Actualicé el apartado de testing del equipo de desarrollo y la carpeta de testing en el Drive grupal con los documentos y archivos correspondientes. Avancé con las tareas autoasignadas, las pasé por las instancias del tablero y las cerré.
 ***
 
-***
-
-## Contribuciones 
-* Sprint 1 
-* Semana 1
+## Contribuciones Sprint 1 
+### Semana 1
 
 ***
 * Donamaría, Julián
@@ -130,6 +115,40 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
     - Realicé el fork del repositorio ISPCFullStackProject a la organización Full Dev Solutions con el nombre AnalizArWeb para que el resto del equipo pueda clonarlo a sus repositorios locales y optimizar las configuraciones necesarias para poder dar inicio a las mejoras propuestas.
     - Actualicé los DNS del dominio analizar.xyz para direccionarlos a los servidores que proveen el servicio de hosting a nuestra aplicación.
     - Al tener que configurar otra notebook ante la rotura de la mía, realicé diferentes pruebas de configuración para definir el stack apropiado para realizar las modificaciones al código necesarias para aplicar las mejoras propuestas. Trabajaremos con NodeJS 18.20.2, Angular/Cli 15.2.6 y npm 10.5.0, con estas versiones podemos lanzar el servidor de Angular y navegar nuestra aplicación web.
+* Link: 
+***
+* Velázquez, Noemí A.
+* Contribución: 
+* Link:
+***
+* Zalazar, María N.
+* Contribución: 
+* Link:
+***
+
+### Semana 2
+
+***
+* Donamaría, Julián
+* Contribución: 
+***
+* Morales, Aníbal E.
+* Contribución: 
+* Link:
+***
+* Morales, Christopher
+* Contribución: 
+* Link:
+***
+* Peralta, Katerinne F.
+* Contribución: 
+***
+* Ponce de León, Diego A.
+* Contribución: 
+* Link: 
+***
+* Pozzo, Carlos D.
+* Contribución: 
 * Link: 
 ***
 * Velázquez, Noemí A.
