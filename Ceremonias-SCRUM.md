@@ -77,11 +77,21 @@ Enlace al documento: (...)
 
 ## Sprint Planning 1 
 
-**Fecha**:  xx/xx/2024 -
-**Horario**:  xx:xx hs -
-**Duración**:  x:xx hs
+**Fecha**:  29/04/2024 -
+**Horario**:  21:00 hs -
+**Duración**:  21:40 hs
 
 **TEMAS DESARROLLADOS**
+
+1. Analizar ideas/sugerencias del equipo referentes a las mejoras propuestas para mejorar 
+nuestra aplicación web. 
+2. Analizar las Issues del Product Backlog y definir las que integrarán el Backlog del Sprint 1.
+3. Definir la gestión del dominio para poner online la aplicación web desarrollada en 2023 
+como proyecto integrador del módulo Programador Web.
+4. Definir la estructura del proyecto en cuanto a cantidad de repositorios que contendrá para
+abordar los requerimientos del proyecto integrador.
+
+Enlace a la ceremonia: https://docs.google.com/document/d/1ra31rjVT9VYDaKlRHgJk1ErJZSej8uICu7YWTiXzPMo/edit
 
 
 ## Daily's Sprint 1
@@ -89,8 +99,47 @@ Enlace al documento: (...)
 Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
 Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
 
-Enlace al documento: (...)
+### Daily 1
 
+**Fecha**: 29/04/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+Tras un breve repaso de los avances de investigación de los miembros del equipo en cuanto a definición del estado actual de operatividad de la aplicación web acordamos utilizar la jornada de hoy para resolver el tema del dominio a adquirir para poder avanzar en su puesta online y en leer y analizar el material sobre accesibilidad web compartido en la carpeta de Drive correspondiente para abordar las mejoras a implementar durante la Planning del Sprint 1 a realizarse de manera sincrónica vía ZOOM desde las 21:00 hs.
+
+Las particularidades de cada una de las acciones y/o aportaciones de cada integrante del equipo serán rubricadas en la sección "Bitácora" de la Wiki del presente proyecto. 
+
+### Daily 2
+
+**Fecha**: 03/05/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+...
+
+### Daily 3
+
+**Fecha**: 06/05/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+...
+
+### Daily 4
+
+**Fecha**: 10/05/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+...
 
 ## Review Sprint 1
 
