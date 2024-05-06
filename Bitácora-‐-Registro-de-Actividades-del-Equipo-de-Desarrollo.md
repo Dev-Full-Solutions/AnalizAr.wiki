@@ -126,6 +126,10 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
 ***
 * Pozzo, Carlos D.
 * Contribución: 
+    - Ante la imposibilidad de utilizar dominios gratuitos porque no permiten el cambio de DNS's necesarios para poner en linea nuestra aplicación web retomé la investigación de dominios de pago. Finalmente resolvimos adquirir el dominio analizar.xyz de Hostinger.
+    - Realicé el fork del repositorio ISPCFullStackProject a la organización Full Dev Solutions con el nombre AnalizArWeb para que el resto del equipo pueda clonarlo a sus repositorios locales y optimizar las configuraciones necesarias para poder dar inicio a las mejoras propuestas.
+    - Actualicé los DNS del dominio analizar.xyz para direccionarlos a los servidores que proveen el servicio de hosting a nuestra aplicación.
+    - Al tener que configurar otra notebook ante la rotura de la mía, realicé diferentes pruebas de configuración para definir el stack apropiado para realizar las modificaciones al código necesarias para aplicar las mejoras propuestas. Trabajaremos con NodeJS 18.20.2, Angular/Cli 15.2.6 y npm 10.5.0, con estas versiones podemos lanzar el servidor de Angular y navegar nuestra aplicación web.
 * Link: 
 ***
 * Velázquez, Noemí A.
