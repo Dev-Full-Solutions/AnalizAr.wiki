@@ -4,13 +4,13 @@ Aquí se podrán visualizar el contenido de las distintas ceremonias, tales como
 
 Beneficios de las Ceremonias Scrum en nuestro equipo de trabajo:
 
-•	1-Mejora la transparencia y la comunicación dentro del equipo.
+ 	    1. Mejora la transparencia y la comunicación dentro del equipo.
 
-•	2-Permite una planificación flexible y adaptativa.
+	    2. Permite una planificación flexible y adaptativa.
 
-•	3-Facilita la identificación temprana de problemas y la toma de decisiones basadas en datos.
+	    3. Facilita la identificación temprana de problemas y la toma de decisiones basadas en datos.
 
-•	4-Fomenta la colaboración y la responsabilidad compartida.
+	    4. Fomenta la colaboración y la responsabilidad compartida.
 
 A continuación se mostraran en detalle las distintas Ceremonias.
 
@@ -118,6 +118,8 @@ Las particularidades de cada una de las acciones y/o aportaciones de cada integr
 **Recurso**: WhatsApp (Grupo Dev Full Solutions)
 
 **TEMAS DESARROLLADOS**
+
+Se investigaron las tecnologías y librerías empleadas en el desarrollo del proyecto, junto con sus respectivas versiones y compatibilidades, con el objetivo de garantizar una uniformidad en el trabajo de todo el equipo. Durante este proceso, se identificaron ciertos problemas de compatibilidad con algunas librerías de Angular, lo que llevó a la exploración de alternativas en caso de ser necesario su sustitución.
 
 ...
 
