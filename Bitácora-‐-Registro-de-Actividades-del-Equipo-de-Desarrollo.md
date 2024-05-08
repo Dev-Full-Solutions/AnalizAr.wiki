@@ -99,7 +99,7 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
 * Link:
 ***
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Cree un archivo Drive para redactar las Historias de Usuario y las TK correspondientes a este sprint 1, trabajamos de forma colaborativa con mi compañera Noemi Zalazar, en ir cargando las US Y TK en el repositorio remoto. Me auto asigné una de las US y comencé a investigar como llevarla a cabo. Actualice en documento IEEE830. 
 ***
 * Ponce de León, Diego A.
 * Contribución: 
