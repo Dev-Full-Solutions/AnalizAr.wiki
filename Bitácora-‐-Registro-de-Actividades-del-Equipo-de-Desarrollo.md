@@ -163,3 +163,76 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
 * Contribución: 
 * Link:
 ***
+
+## Contribuciones Sprint 2 
+### Semana 1
+
+***
+* Donamaría, Julián
+* Contribución: 
+***
+* Morales, Aníbal E.
+* Contribución: 
+* Link:
+***
+* Morales, Christopher
+* Contribución: 
+* Link:
+***
+* Peralta, Katerinne F.
+* Contribución:  
+***
+* Ponce de León, Diego A.
+* Contribución: 
+      
+* Link: 
+    
+***
+* Pozzo, Carlos D.
+* Contribución: 
+    
+* Link: 
+***
+* Velázquez, Noemí A.
+* Contribución: 
+* Link:
+***
+* Zalazar, María N.
+* Contribución: 
+
+* Link:
+***
+
+### Semana 2
+
+***
+* Donamaría, Julián
+* Contribución: 
+***
+* Morales, Aníbal E.
+* Contribución: 
+* Link:
+***
+* Morales, Christopher
+* Contribución: 
+* Link:
+***
+* Peralta, Katerinne F.
+* Contribución: 
+***
+* Ponce de León, Diego A.
+* Contribución: 
+* Link: 
+***
+* Pozzo, Carlos D.
+* Contribución: 
+* Link: 
+***
+* Velázquez, Noemí A.
+* Contribución: 
+* Link:
+***
+* Zalazar, María N.
+* Contribución: 
+* Link:
+***
