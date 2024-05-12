@@ -149,6 +149,10 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
 ***
 * Ponce de León, Diego A.
 * Contribución: 
+    - Se sacó del tracking a la base de datos interna SQLITE3 para evitar conflictos agregándola al .gitignore
+    - Se arregló bug de enlaces internos en la página principal los cuales no redireccionaban a las diferentes secciones
+    - Se corrigió textos que presentaban caracteres que generaban errores como el @ por ejemplo
+    - Se hizo mejoras visuales a elementos de la página principal
 * Link: 
 ***
 * Pozzo, Carlos D.
