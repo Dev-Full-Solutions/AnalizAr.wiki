@@ -48,7 +48,6 @@ Desarrollaremos las siguientes mejoras:
 
 Enlace a la ceremonia: https://docs.google.com/document/d/1x6r-z2G-oo6mxndgflZa1OFjA_qu2dSS8Q9RSxq30d0/edit?usp=drive_link
 
-
 ## Daily's Sprint 0
 
 Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
@@ -56,13 +55,11 @@ Las mismas se registrarán en documento de Google alojado en la carpeta de Drive
 
 Enlace al documento: (...)
 
-
 ## Review Sprint 0
 
 **Fecha**:  xx/xx/2024
 
 (Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo).
-
 
 ## Retrospective Sprint 0
 
@@ -72,8 +69,6 @@ Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sinc
 Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
 
 Enlace al documento: (...)
-
-
 
 ## Sprint Planning 1 
 
@@ -92,7 +87,6 @@ como proyecto integrador del módulo Programador Web.
 abordar los requerimientos del proyecto integrador.
 
 Enlace a la ceremonia: https://docs.google.com/document/d/1ra31rjVT9VYDaKlRHgJk1ErJZSej8uICu7YWTiXzPMo/edit
-
 
 ## Daily's Sprint 1
 
@@ -121,8 +115,6 @@ Las particularidades de cada una de las acciones y/o aportaciones de cada integr
 
 Se investigaron las tecnologías y librerías empleadas en el desarrollo del proyecto, junto con sus respectivas versiones y compatibilidades, con el objetivo de garantizar una uniformidad en el trabajo de todo el equipo. Durante este proceso, se identificaron ciertos problemas de compatibilidad con algunas librerías de Angular, lo que llevó a la exploración de alternativas en caso de ser necesario su sustitución.
 
-...
-
 ### Daily 3
 
 **Fecha**: 06/05/2024
@@ -132,8 +124,6 @@ Se investigaron las tecnologías y librerías empleadas en el desarrollo del pro
 **TEMAS DESARROLLADOS**
 
 Debido a que todavía tenemos problemas de configuración en los equipos de algunos miembros del equipo de desarrollo, resolvemos trabajar a lo largo del día de hoy en resolver los inconvenientes para que todos estemos en condiciones de iniciar los desarrollos de las mejoras propuestas.
-
-...
 
 ### Daily 4
 
@@ -147,25 +137,20 @@ Realizamos un punteo de las issues en desarrollo, realizadas y pendientes del ba
 
 Así mismo realizamos un punteo del estado de avance de la documentación a la fecha y nos asignamos tareas para que todos puedan cumplimentar este requisito al momento de entregar el producto correspondiente al presente Sprint.
 
-...
-
 ## Review Sprint 1
 
 **Fecha**:  xx/xx/2024
 
-(Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo).
-
+(Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo. Al día de la fecha tenemos pendiente la ceremonia Review del Sprint 0).
 
 ## Retrospectiva Sprint 1
 
-**Fecha**:  xx/xx/2024
+**Fecha**:  12/05/2024
 
 Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
 Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
 
 Enlace al documento: (...)
-
-
 
 ## Sprint Planning 2
 
@@ -175,14 +160,12 @@ Enlace al documento: (...)
 
 **TEMAS DESARROLLADOS**
 
-
 ## Daily's Sprint 2
 
 Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
 Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
 
 Enlace al documento: (...)
-
 
 ## Review Sprint 2
 
