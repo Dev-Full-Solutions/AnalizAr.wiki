@@ -131,6 +131,8 @@ Se investigaron las tecnologías y librerías empleadas en el desarrollo del pro
 
 **TEMAS DESARROLLADOS**
 
+Debido a que todavía tenemos problemas de configuración en los equipos de algunos miembros del equipo de desarrollo, resolvemos trabajar a lo largo del día de hoy en resolver los inconvenientes para que todos estemos en condiciones de iniciar los desarrollos de las mejoras propuestas.
+
 ...
 
 ### Daily 4
@@ -140,6 +142,10 @@ Se investigaron las tecnologías y librerías empleadas en el desarrollo del pro
 **Recurso**: WhatsApp (Grupo Dev Full Solutions)
 
 **TEMAS DESARROLLADOS**
+
+Realizamos un punteo de las issues en desarrollo, realizadas y pendientes del backlog del Sprint en curso para asignarnos aquellas que vamos a implementar y definir cuáles quedará para un nuevo proyecto por falta de tiempo para abordarlas y que forman parte del producto deseado establecido en la planning.
+
+Así mismo realizamos un punteo del estado de avance de la documentación a la fecha y nos asignamos tareas para que todos puedan cumplimentar este requisito al momento de entregar el producto correspondiente al presente Sprint.
 
 ...
 
