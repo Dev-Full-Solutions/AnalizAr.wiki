@@ -157,6 +157,9 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
 ***
 * Velázquez, Noemí A.
 * Contribución: 
+    - Entre lunes y martes estuve trabajando en revisar las issues del Sprint 1 y actualizando el estado de progreso en el tablero Kanban. Luego estuve trabajando sobre el backend para poder acceder a los datos de la base local y mostrarlos desde el frontend de la aplicación web. Finalmente, habiendo logrado la conexión entre frontend y backend realicé un recorrido por cada uno de los componentes de la SPA y de sus fincionalidades para corroborar que todo esté funcionando correctamente para poder actualizar el repositorio remoto, así el resto del equipo puede actualizar sus repositorios locales y trabajar sobre las mejoras propuestas para esta fase de desarrollo.
+    - A partir del miércoles abordé el desarrollo para añadir un botón de descarga de la APK de nuestra aplicación móvil de Android desde el footer se la  SPA, para que pueda estar accesible en todo momento para los usuarios. Luego uniformé el diseño de los componentes homónimos "Planes" y "Productos" para una mejor estética y experiencia de usuario.
+    - Durante la finalización de la semana asisto a algunos miembros del equipo en temas de actualización de sus repositorios y a completar la documentación de ésta semana de trabajo y del tablero Kanban.
 * Link:
 ***
 * Zalazar, María N.
