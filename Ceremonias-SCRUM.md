@@ -68,7 +68,7 @@ Enlace al documento: (...)
 Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
 Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
 
-Enlace al documento: (...)
+Enlace al documento: https://docs.google.com/document/d/1La0q8Wk3_d-1EsfQhPIsmcJCZEGhkMLRnQ66wYSMZZM/edit?usp=drive
 
 ## Sprint Planning 1 
 
@@ -150,7 +150,7 @@ Así mismo realizamos un punteo del estado de avance de la documentación a la f
 Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
 Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
 
-Enlace al documento: (...)
+Enlace al documento: https://docs.google.com/document/d/1HK4Cas2vU3lqkd7PKNs0TwsTnDaCF9j9PzjSlpyug-Q/edit?usp=drive_link
 
 ## Sprint Planning 2
 
