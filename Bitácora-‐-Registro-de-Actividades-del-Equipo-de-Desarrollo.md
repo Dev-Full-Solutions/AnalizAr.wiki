@@ -167,7 +167,12 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
 * Link:
 ***
 * Zalazar, María N.
-* Contribución: 
+* Contribución: Investigué sobre lectores de pantalla y utilicé diferentes opciones de lectores para realizar una revisión de accesibilidad de la web.
+Trabajé en la US sobre accesibilidad para usuarios dependientes de lectores de pantalla. Modifiqué contenido que generaban falta de fluidez en la visita del usuario mediante ese tipo de herramientas, incorporé atributo ARIA en puntos relevantes para brindar información adicional sobre la estructura de la web para mejorar la experiencia del usuario.
+Optimicé las descripciones de las imágenes principales de la web, testeando, también, mediante lectores de pantalla para constatar la accesibilidad a las mismas.
+Trabajé colaborativamente en mantener el tablero kanban actualizado con el objetivo en cumplir con un flujo de trabajo ordenado y cumplimentando las nomenclaturas solicitadas.
+Realicé actualizaciones de contenido y estructura en la wiki del repositorio.
+Trabajé en la documentación de casos de prueba de testing.
 * Link:
 ***
 
