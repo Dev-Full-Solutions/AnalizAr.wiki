@@ -18,7 +18,7 @@ Nuestra bitácora se actualiza de manera continua, ofreciendo un flujo constante
 
 ***
 * Donamaría, Julián
-* Contribución: 
+* Contribución: investigación sobre mejoras del producto.
 ***
 * Morales, Aníbal E.
 * Contribución: 
@@ -52,7 +52,7 @@ Nuestra bitácora se actualiza de manera continua, ofreciendo un flujo constante
 
 ***
 * Donamaría, Julián
-* Contribución: intenté instalar la app web.
+* Contribución: intenté instalar la app web y compartí experiencias con el grupo.
 ***
 * Morales, Aníbal E.
 * Contribución: Durante la semana clone y conecte el repositorio, hice mi presentacion como desarrollador en el apartado dispuesto para eso.
@@ -88,7 +88,7 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
 
 ***
 * Donamaría, Julián
-* Contribución: 
+* Contribución: no pude dedicar tiempo
 ***
 * Morales, Aníbal E.
 * Contribución: 
@@ -134,7 +134,7 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
 
 ***
 * Donamaría, Julián
-* Contribución: 
+* Contribución: agregar capacidad para cambiar tamaño de letra
 ***
 * Morales, Aníbal E.
 * Contribución: 
