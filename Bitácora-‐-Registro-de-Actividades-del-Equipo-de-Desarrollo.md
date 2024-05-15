@@ -88,7 +88,7 @@ A modo de investigacion, estuve averiguando como podemos testear la API que usar
 
 ***
 * Donamaría, Julián
-* Contribución: no pude dedicar tiempo
+* Contribución: escribí una guía para utilizar Git y Github en el equipo de desarrollo.
 ***
 * Morales, Aníbal E.
 * Contribución: 
