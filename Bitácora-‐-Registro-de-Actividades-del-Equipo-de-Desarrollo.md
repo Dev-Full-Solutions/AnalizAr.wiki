@@ -166,7 +166,7 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
 * Link: 
 ***
 * Velázquez, Noemí A.
-* Contribución: 
+* Contribución: Analisis de implementacion de Servicio de domotica, para la que se considera de utilidad el Control de forma remota de Aire acondicionado 
 * Link:
 ***
 * Zalazar, María N.
