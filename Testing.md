@@ -29,6 +29,9 @@ Casos de prueba Sprint 1
 * Documentación del testeo realizado:
 https://docs.google.com/document/d/1flH-Skusn3w1dkUlCd-HCeEyPFHcgPaS/edit?usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 
+* Caso de Prueba AnalizArWeb.side:
+https://drive.google.com/file/d/1-ADWTVEvbakkrUFNX9wmAMD7N3Bh6Rx9/view?usp=drive_link
+
 ***
 
 
