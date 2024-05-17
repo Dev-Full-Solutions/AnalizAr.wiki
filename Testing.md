@@ -16,12 +16,18 @@ https://docs.google.com/document/d/1oH5wzu5-Jm6mfFr75zaDxDnjeLCIjuVI/edit?usp=sh
 
 ***
 
-Casos de prueba 
+Casos de prueba Sprint 0
+* Documentación del testeo realizado:
 https://docs.google.com/document/d/1INZua0Zq0jVBsrusWx641TQdDDAwKcgz/edit?usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 
-Casos de prueba AnalizAr no funcional.side
+* Casos de prueba AnalizAr no funcional.side
 https://drive.google.com/file/d/1NTXiVqLUs8qQtdSAVXaNqK9lQuBVpGmC/view?usp=sharing
 
+
+***
+Casos de prueba Sprint 1
+* Documentación del testeo realizado:
+https://docs.google.com/document/d/1flH-Skusn3w1dkUlCd-HCeEyPFHcgPaS/edit?usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 
 ***
 
