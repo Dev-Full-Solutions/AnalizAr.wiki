@@ -145,7 +145,7 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
 * Link:
 ***
 * Peralta, Katerinne F.
-* Contribución: Comence a trabajar sobre la tarea que me asigne, que era poder recorrer toda la aplicación web mediante la tecla Tab, la finalice. Me asigne otra de las tareas , agregar un símbolo de obligatoriedad en los formularios, la desarrolle y finalice. Complete el documento IEEE830.
+* Contribución: Comencé a trabajar sobre la tarea que me asigne, que era poder recorrer toda la aplicación web mediante la tecla Tab, la finalice. Me asigne otra de las tareas , agregar un símbolo de obligatoriedad en los formularios, la desarrolle y finalice. Complete el documento IEEE830. Realice la grabación de los casos de prueba para el sprint 1 mediante la herramienta Selenium.
 ***
 * Ponce de León, Diego A.
 * Contribución: 
