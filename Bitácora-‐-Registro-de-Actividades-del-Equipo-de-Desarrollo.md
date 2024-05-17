@@ -153,6 +153,9 @@ Asimismo, organicé la documentación para generar los casos de prueba correspon
     - Se arregló bug de enlaces internos en la página principal los cuales no redireccionaban a las diferentes secciones
     - Se corrigió textos que presentaban caracteres que generaban errores como el @ por ejemplo
     - Se hizo mejoras visuales a elementos de la página principal
+    - Se agregó confirmación al intentar eliminar algún elemento, siendo cliente o administrador
+    - Se hizo mejoras visuales a elementos en algunas vistas nuevas
+    - Se solucionó bug de input de tipo rango en formularios de vista "iluminación"
 * Link: 
 ***
 * Pozzo, Carlos D.
