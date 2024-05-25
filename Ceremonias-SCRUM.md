@@ -178,6 +178,5 @@ Enlace al documento: (...)
 **Fecha**:  xx/xx/2024
 
 Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
-Las mismas se documentarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
 
-Enlace al documento: (...)
+Enlace al documento: [Retrospectiva sprint 2](https://ideaboardz.com/for/Retrospectiva/5290941)
