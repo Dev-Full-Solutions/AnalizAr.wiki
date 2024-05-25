@@ -175,7 +175,7 @@ Enlace al documento: (...)
 
 ## Retrospectiva Sprint 2
 
-**Fecha**:  xx/xx/2024
+**Fecha**:  02/06/2024
 
 Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
 
