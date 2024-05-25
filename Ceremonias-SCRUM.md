@@ -179,4 +179,4 @@ Enlace al documento: (...)
 
 Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
 
-Enlace al documento: [Retrospectiva sprint 2](https://ideaboardz.com/for/Retrospectiva/5290941)
+Enlace al tablero: [Retrospectiva sprint 2](https://ideaboardz.com/for/Retrospectiva/5290941)
