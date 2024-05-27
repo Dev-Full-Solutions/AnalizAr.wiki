@@ -214,6 +214,29 @@ Trabajé en la documentación de casos de prueba de testing.
 ***
 * Zalazar, María N.
 * Contribución: 
+Trabajo colaborativo junto a mi compañera K. Peralta, de redacción, actualización y revisión de issues de acuerdo a la nomenclatura solicitada.
+
+Android Studio
+Pruebas de funcionamiento en entorno local.
+Revisión de versionado. 
+IDE Android Studio Giraffe 2022.3.1 Patch 1 
+Android Gradle Plugins Version: 8.1.2
+Gradle Version; 8.0
+SDK Version: API 33
+Kotlin Version: 1.8.10
+Groovy Version: 3.0.13
+JVM: 17.0.8
+Pixel:(411 x 731 dp, 420dpi) 
+
+Redacción de texto orientativo para crear nuevas activities: https://docs.google.com/document/d/1txnEcQeLUsREVoC2HNMKi-b8C6fmLPJB/edit?usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
+
+Creación de nuevo tablero Kanban para mejorar la organización del flujo de trabajo del sprint.
+https://github.com/orgs/Dev-Full-Solutions/projects/4
+
+Creación de texto con lineamientos a seguir en la optimización del uso de Github/Kanban.
+https://docs.google.com/document/d/1XZPCo5C7__pNeNsdbGRVgrcG0pmfaSDr/edit?usp=drive_link&ouid=115519544386003290872&rtpof=true&sd=true
+
+Investigación sobre testeos a aplicar en Android. Inicio de proceso de documentación.
 
 * Link:
 ***
