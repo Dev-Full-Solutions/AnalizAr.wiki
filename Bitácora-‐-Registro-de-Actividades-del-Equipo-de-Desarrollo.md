@@ -205,7 +205,11 @@ Trabajé en la documentación de casos de prueba de testing.
 ***
 * Pozzo, Carlos D.
 * Contribución: 
-    
+    - Instalación de Android Studio en otra notebook por rotura del disco rígido de ma mía al inicio del Sprint 1. Intenté recuperarla mientras tanto pero me ha resultado imposible. Tuve bastantes inconvenientes para poder instalar la versión Giraffe ya que desde la página oficial de Android da error 404 (Page not found) al acceder a las versiones anteriores. Finalmente recurrí a compañeros de estudio del instituto para ver si alguien disponía del instalador. Por suerte Juan lo tenía y hacia fines de la semana pude dejar configurado el programa en mi notebook para trabajar sobre las mejoras en la aplicación móvil. Mientras tanto instalé la versión Jellyfish pero presentaba incompatibilidades con algunas dependencias del proyecto original.
+    - Luego me dediqué a analizar el versionado a implementar con la finalidad de unificar el mismo y minimizar inconvenientes de compatibilidades. Se estableció un versionado actual, uno inferior y otro superior con rangos de compatibilidad. A continuación dejo dicha información en formato de tabla.
+ 
+    ![Versionado Sugerido y Compatibilidades](https://github.com/Dev-Full-Solutions/AnalizAr/assets/106629005/40c0e62c-3457-422e-a1d1-0a8686cc8506)
+    - Por último, generé un reunión sincrónica para definir detalles del sprint backlog y la asignación de issues para cada integrante del equipo.
 * Link: 
 ***
 * Velázquez, Noemí A.
