@@ -195,7 +195,7 @@ Trabajé en la documentación de casos de prueba de testing.
 * Link:
 ***
 * Peralta, Katerinne F.
-* Contribución:  
+* Contribución:  Trabajo colaborativo con mi compañera N. Zalazar de redacción, actualización y revisión de issues de acuerdo a la nomenclatura solicitada. Me asigne una de las issues para desarrollar en Android Studio. Elaboré el documento sobre los posibles errores que puede generar el Gradle de Android Studio.
 ***
 * Ponce de León, Diego A.
 * Contribución: 
