@@ -184,7 +184,7 @@ Trabajé en la documentación de casos de prueba de testing.
 
 ***
 * Donamaría, Julián
-* Contribución: 
+* Contribución: comencé a desarrollar un servicio de notificaciones. 
 ***
 * Morales, Aníbal E.
 * Contribución: 
@@ -249,7 +249,7 @@ Investigación sobre testeos a aplicar en Android. Inicio de proceso de document
 
 ***
 * Donamaría, Julián
-* Contribución: 
+* Contribución: finalicé el desarrollo de un servicio de notificaciones.
 ***
 * Morales, Aníbal E.
 * Contribución: 
