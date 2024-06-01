@@ -264,6 +264,9 @@ Investigación sobre testeos a aplicar en Android. Inicio de proceso de document
 ***
 * Ponce de León, Diego A.
 * Contribución: 
+    - Cambio de icono del menú inferior de la aplicación
+    - Creación de activity "Servicios", la cual contendrá los botones de acceso a los mismos
+    - Genero la nueva navegabilidad entre el menú con su nuevo icono y la nueva activity
 * Link: 
 ***
 * Pozzo, Carlos D.
