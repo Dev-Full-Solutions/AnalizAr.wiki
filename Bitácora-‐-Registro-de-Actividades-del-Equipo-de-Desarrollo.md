@@ -260,7 +260,7 @@ Investigación sobre testeos a aplicar en Android. Inicio de proceso de document
 * Link:
 ***
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Finalice el desarrollo de la activity de poder visualizar y controlar la iluminación del hogar. Trabaje sobre la actualización y ultima revisión exhaustiva del documento IEEE830. Tambien el trabajo colaborativo con mi compañera N. Zalazar sobre lo requerido en el área de Testing.
 ***
 * Ponce de León, Diego A.
 * Contribución: 
