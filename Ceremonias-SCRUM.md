@@ -139,9 +139,11 @@ Así mismo realizamos un punteo del estado de avance de la documentación a la f
 
 ## Review Sprint 1
 
-**Fecha**:  xx/xx/2024
+**Fecha**:  17/05/2024
 
-(Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo. Al día de la fecha tenemos pendiente la ceremonia Review del Sprint 0).
+Se programó con la profesora Viviana Guillen desde la planilla de Drive habilitada para tal fin la realización de esta ceremonia SCRUM entre las 20:30 y las 20:45 hs a través del enlace de Google Meet provisto en la plataforma del ISPC.
+
+Posteriormente recibimos las rúbricas el sábado 18 de mayo. Adjuntamos enlace al documento recibido: https://docs.google.com/document/d/1y95_jn3QtuUYa5mDHAswy-21wUv1zWAKEAJOYg58ids/edit?usp=sharing
 
 ## Retrospectiva Sprint 1
 
