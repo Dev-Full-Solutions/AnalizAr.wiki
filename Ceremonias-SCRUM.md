@@ -169,14 +169,17 @@ Enlace al documento: (...)
 
 ## Review Sprint 2
 
-**Fecha**:  xx/xx/2024
+**Fecha**:  06/06/2024
+**Hora**: 19:10 a 19:30
 
-(Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo).
+De acuerdo a los lineamientos definidos por el instituto, hemos solicitado nuestra revisión con la profesora Viviana Guillen desde el "Foro por Equipos de Trabajo" del aula virtual.
+
+**Enlace**: https://acceso.ispc.edu.ar/mod/forum/discuss.php?d=69486
 
 ## Retrospectiva Sprint 2
 
-**Fecha**:  02/06/2024
+**Fecha**:  03/06/2024
 
-Se desarrollarán los Domingos de cada semana de cierre de sprint de manera sincrónica vía ZOOM.
+Se realiza en el día de la fecha por ser la fecha límite de entrega del Sprint 2. En esta ocasión hemos resuelto implementar el recurso IdeaBoardZ para la presente ceremonia SCRUM.
 
 Enlace al tablero: [Retrospectiva sprint 2](https://ideaboardz.com/for/Retrospectiva/5290941)
