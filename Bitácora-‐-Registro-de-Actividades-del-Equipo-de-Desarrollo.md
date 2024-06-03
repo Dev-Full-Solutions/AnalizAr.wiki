@@ -271,6 +271,12 @@ Investigación sobre testeos a aplicar en Android. Inicio de proceso de document
 ***
 * Pozzo, Carlos D.
 * Contribución: 
+    - Mi contribución estuve enfocada en realizar mejoras de funcionalidades de accesibilidad para alcanzar a un mayor número de usuarios.
+    - En primer término corroboré que se utilicen las unidades de medida "sp" para que los textos sean escalables y "dp" para que las imágenes también lo sean.
+    - A continuación me enfoqué en la activity Contacto realizando ajustes de Strings para que los elementos de la activity sean escalables para cualquiera de los tamaños de texto soportados por mi celular Samsung A22, evitando así los desbormientos en la gama superior.
+    - También corroboré la utilización adecuada del atributo contentDescription para que los lectores de pantalla como Talkback puedan brindar información correcta a usuarios de visibilidad reducida o nula.
+    - Incorporé el atributo android:importantForAccesibility="no" sobre la imágen principal de la activity paraa que no sea tenida en cuenta durante la navegación por teclado con la finalidad de hacer más productiva la navegacíon de los usuarios por medio de este recurso.
+    - Por último, apliqué los atributos android:focusable, android:focusableInTouchMode y android:nextFocusForward para que los elementos interactivos definidos sean focusables y que se siga una secuencia ordenada mediante la navegación por teclado.
 * Link: 
 ***
 * Velázquez, Noemí A.
