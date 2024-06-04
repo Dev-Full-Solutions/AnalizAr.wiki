@@ -37,8 +37,8 @@ Casos de prueba Sprint 2
 * Documentación del testeo realizado:
 https://docs.google.com/document/d/12lzcfsdCIeXydJCRB04-aEFO2F1Z8YUx/edit
 
-* Caso de Prueba AnalizAr App Anroid:
-
+* Caso de Prueba AnalizAr App Anroid (video): 
+https://drive.google.com/file/d/1XIsw-EOvPAAn1fyW9Kg5CCEJCQ9IsG7W/view?usp=sharing
 
 ***
 
