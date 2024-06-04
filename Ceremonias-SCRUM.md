@@ -156,11 +156,15 @@ Enlace al documento: https://docs.google.com/document/d/1HK4Cas2vU3lqkd7PKNs0Tws
 
 ## Sprint Planning 2
 
-**Fecha**:  xx/xx/2024 -
-**Horario**:  xx:xx hs -
-**Duración**:  x:xx hs
+**Fecha**:  13/05/2024 -
+**Horario**:  21:00 hs -
+**Duración**:  1:00 hs
 
 **TEMAS DESARROLLADOS**
+1. Analizar las rúbricas correspondientes al presente sprint para establecer los ejes de desarrollo que darán lugar a las issues del Sprint Backlog. 
+2. Establecer las tareas a realizar durante la presente semana previa a la fecha de inicio del Sprint 2.
+
+Enlace a la ceremonia: https://docs.google.com/document/d/1zsO8aXlutlly6Oxd8f_RgqyXIB2sKEEvea-Rp2jz9jY/edit
 
 ## Daily's Sprint 2
 
