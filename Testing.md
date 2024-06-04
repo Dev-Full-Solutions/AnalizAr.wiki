@@ -33,6 +33,14 @@ https://docs.google.com/document/d/1flH-Skusn3w1dkUlCd-HCeEyPFHcgPaS/edit?usp=sh
 https://drive.google.com/file/d/1-ADWTVEvbakkrUFNX9wmAMD7N3Bh6Rx9/view?usp=drive_link
 
 ***
+Casos de prueba Sprint 2
+* Documentación del testeo realizado:
+https://docs.google.com/document/d/12lzcfsdCIeXydJCRB04-aEFO2F1Z8YUx/edit
+
+* Caso de Prueba AnalizAr App Anroid:
+
+
+***
 
 
 Guía de Buenas Prácticas de Testing
