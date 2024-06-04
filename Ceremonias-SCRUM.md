@@ -51,13 +51,13 @@ Enlace a la ceremonia: https://docs.google.com/document/d/1x6r-z2G-oo6mxndgflZa1
 ## Daily's Sprint 0
 
 Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
-Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+Las mismas se registrarán en este segmento de la Wiki.
 
 Enlace al documento: (...)
 
 ## Review Sprint 0
 
-**Fecha**:  xx/xx/2024
+**Fecha**:  17/05/2024
 
 (Se desarrolla durante el encuentro sincrónico del EC. Se programa con la profesora Viviana Guillen desde el foro de nuestro grupo).
 
@@ -91,7 +91,7 @@ Enlace a la ceremonia: https://docs.google.com/document/d/1ra31rjVT9VYDaKlRHgJk1
 ## Daily's Sprint 1
 
 Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
-Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+Las mismas se registrarán en este segmento de la Wiki.
 
 ### Daily 1
 
@@ -169,9 +169,51 @@ Enlace a la ceremonia: https://docs.google.com/document/d/1zsO8aXlutlly6Oxd8f_Rg
 ## Daily's Sprint 2
 
 Se desarrollarán Lunes y Viernes de cada semana de manera asíncrona vía grupo institucional de WhatsApp.
-Las mismas se registrarán en documento de Google alojado en la carpeta de Drive "Ceremonias SCRUM".
+Las mismas se registrarán en este segmento de la Wiki.
 
-Enlace al documento: (...)
+### Daily 1
+
+**Fecha**: xx/xx/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+Tras un breve repaso de los avances de investigación de los miembros del equipo en cuanto a definición del estado actual de operatividad de la aplicación web acordamos utilizar la jornada de hoy para resolver el tema del dominio a adquirir para poder avanzar en su puesta online y en leer y analizar el material sobre accesibilidad web compartido en la carpeta de Drive correspondiente para abordar las mejoras a implementar durante la Planning del Sprint 1 a realizarse de manera sincrónica vía ZOOM desde las 21:00 hs.
+
+Las particularidades de cada una de las acciones y/o aportaciones de cada integrante del equipo serán rubricadas en la sección "Bitácora" de la Wiki del presente proyecto. 
+
+### Daily 2
+
+**Fecha**: xx/xx/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+Se investigaron las tecnologías y librerías empleadas en el desarrollo del proyecto, junto con sus respectivas versiones y compatibilidades, con el objetivo de garantizar una uniformidad en el trabajo de todo el equipo. Durante este proceso, se identificaron ciertos problemas de compatibilidad con algunas librerías de Angular, lo que llevó a la exploración de alternativas en caso de ser necesario su sustitución.
+
+### Daily 3
+
+**Fecha**: xx/xx/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+Debido a que todavía tenemos problemas de configuración en los equipos de algunos miembros del equipo de desarrollo, resolvemos trabajar a lo largo del día de hoy en resolver los inconvenientes para que todos estemos en condiciones de iniciar los desarrollos de las mejoras propuestas.
+
+### Daily 4
+
+**Fecha**: xx/xx/2024
+**Modalidad**: Asíncrona
+**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+
+**TEMAS DESARROLLADOS**
+
+Realizamos un punteo de las issues en desarrollo, realizadas y pendientes del backlog del Sprint en curso para asignarnos aquellas que vamos a implementar y definir cuáles quedará para un nuevo proyecto por falta de tiempo para abordarlas y que forman parte del producto deseado establecido en la planning.
+
+Así mismo realizamos un punteo del estado de avance de la documentación a la fecha y nos asignamos tareas para que todos puedan cumplimentar este requisito al momento de entregar el producto correspondiente al presente Sprint.
 
 ## Review Sprint 2
 
