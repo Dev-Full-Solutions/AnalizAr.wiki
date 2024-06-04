@@ -284,6 +284,7 @@ Investigación sobre testeos a aplicar en Android. Inicio de proceso de document
 * Link:
 ***
 * Zalazar, María N.
-* Contribución: 
+* Contribución: Modifiqué la ActivityMain e incorporé un botón accesible que enlaza hacia la nueva actividad WebAccess. Esta última se creó con la finalidad de cumplir el requerimiento de conectar la aplicación Android con la SPA mediante un botón. La WebAccessActivity cuenta con un título, descripción, una imagen promocional previamente diseñada, un llamado a la acción (todo ello con un enfoque en el área de marketing) y, finalmente, el botón para acceder a la web del producto. 
+Además de trabajar en las actividades mencionadas, estuve trabajando colaborativamente durante la semana con mi compañera K. Peralta, tanto en la documentación de GitHub y Kanban, como en el área de pruebas para cumplir con los casos de prueba correspondientes a este sprint.
 * Link:
 ***
