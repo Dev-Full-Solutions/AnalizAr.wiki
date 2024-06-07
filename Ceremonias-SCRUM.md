@@ -173,47 +173,57 @@ Las mismas se registrarán en este segmento de la Wiki.
 
 ### Daily 1
 
-**Fecha**: xx/xx/2024
+**Fecha**: 20/05/2024
 **Modalidad**: Asíncrona
-**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+**Recurso**: WhatsApp (Grupo AnalizAr App Móvil)
 
 **TEMAS DESARROLLADOS**
 
-Tras un breve repaso de los avances de investigación de los miembros del equipo en cuanto a definición del estado actual de operatividad de la aplicación web acordamos utilizar la jornada de hoy para resolver el tema del dominio a adquirir para poder avanzar en su puesta online y en leer y analizar el material sobre accesibilidad web compartido en la carpeta de Drive correspondiente para abordar las mejoras a implementar durante la Planning del Sprint 1 a realizarse de manera sincrónica vía ZOOM desde las 21:00 hs.
+Iniciamo laúltima etapa de desarrollo de nuestro proyecto AnalizAr con la presentación de un documento interno sobre "Manejo efectivo de Kanban" para organizarnos desde el inicio y mejorar la performance individual y grupal a lo largo del presente sprint.
 
-Las particularidades de cada una de las acciones y/o aportaciones de cada integrante del equipo serán rubricadas en la sección "Bitácora" de la Wiki del presente proyecto. 
+También pusimo a consideración el documento de Drive "Sprint 2 #US - #TK" con la base de los items a desarrollar para que todos realicen una lectura reflexiva y sugieran mejoras o dejen constancia de que están de acuerdo con su contenido. Este documento será la base de la segunda reunión de nuestra planning para ultimar detalles y poder proceder a la confección del Sprint Backlog.
 
 ### Daily 2
 
-**Fecha**: xx/xx/2024
+**Fecha**: 24/05/2024
 **Modalidad**: Asíncrona
-**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+**Recurso**: WhatsApp (Grupo AnalizAr App Móvil)
 
 **TEMAS DESARROLLADOS**
 
-Se investigaron las tecnologías y librerías empleadas en el desarrollo del proyecto, junto con sus respectivas versiones y compatibilidades, con el objetivo de garantizar una uniformidad en el trabajo de todo el equipo. Durante este proceso, se identificaron ciertos problemas de compatibilidad con algunas librerías de Angular, lo que llevó a la exploración de alternativas en caso de ser necesario su sustitución.
+Luego de diferente pruebas de reinstalación de Android Studio hasta conseguir la versión Giraffe, hemos acordado y dejado definido el versionado de desarrollo para evitar posibles incompatibilidades durante la compilación/traspilación de las mejoras. Dicho versionado quedó registrado en la bitácora de la presente Wiki.
+
+Así mismo repasamos la funcionalidad de los perfiles de usuarios y su gestión a través de la autenticación con Firebase.
 
 ### Daily 3
 
-**Fecha**: xx/xx/2024
+**Fecha**: 27/05/2024
 **Modalidad**: Asíncrona
-**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+**Recurso**: WhatsApp (Grupo AnalizAr App Móvil)
 
 **TEMAS DESARROLLADOS**
 
-Debido a que todavía tenemos problemas de configuración en los equipos de algunos miembros del equipo de desarrollo, resolvemos trabajar a lo largo del día de hoy en resolver los inconvenientes para que todos estemos en condiciones de iniciar los desarrollos de las mejoras propuestas.
+Completada la confección del nuevo tablero Kanban para la gestión del Sprint 2, procedimos a compartirlo con los miembros del equipo para ir asignándose las issues que desarrollaremos.
+
+Finalmente dimos por finalizada la #TK61 con la presentación de una tabla de 3 columnas, las cuales contienen el versionado actual definido para el desarrollo y 2 versionados alternativos y compatibles, uno de versiones más antiguas y otro de versiones más modernas.
+
+También acordamos cambiar el ícono "Alertas" desarrollado en la versión anterior de nuestro producto y reemplazarlo por "Servicios", el cual, habilita una nueva activity dónde se listarán todos los servicios disponibles a la fecha. La funcionalidad más significativa de este cambio es que la misma será adaptable a los servicios disponibles en cualquier momento, pudiéndose ampliar a nuevos servicios, modificar servicios o eliminar servicios. De este modo ganamos en adaptabilidad de este segmento del producto tecnológico.
 
 ### Daily 4
 
-**Fecha**: xx/xx/2024
+**Fecha**: 31/05/2024
 **Modalidad**: Asíncrona
-**Recurso**: WhatsApp (Grupo Dev Full Solutions)
+**Recurso**: WhatsApp (Grupo AnalizAr App Móvil)
 
 **TEMAS DESARROLLADOS**
 
-Realizamos un punteo de las issues en desarrollo, realizadas y pendientes del backlog del Sprint en curso para asignarnos aquellas que vamos a implementar y definir cuáles quedará para un nuevo proyecto por falta de tiempo para abordarlas y que forman parte del producto deseado establecido en la planning.
+Iniciamos la jornada de desarrollo haciendo una revisión de los grados de avance de las mejoras en proceso, con la finalidad de actualizar el % de progreso y poder programar los últimos días disponibles para lograr la nueva versión de nuestro producto tecnológico.
 
-Así mismo realizamos un punteo del estado de avance de la documentación a la fecha y nos asignamos tareas para que todos puedan cumplimentar este requisito al momento de entregar el producto correspondiente al presente Sprint.
+Todos los procesos de dessarrollo de mejoras programadas tienen un grado de avance superior al 70% excepto el de Aire Acondicionado, a cargo de Noemí Velázquez, de quién no logramos obtener feedback a la fecha.
+
+Como en principio definimos que esta mejora forma parte del producto deseado, hemos distribuído el tiempo restante en completar y testear las mejoras correspondientes a nuestro MVP. Una vez logrado nuestro principal objetivo, analizaremos redistribuir tareas en la búsqueda de desarrollar dicho módulo.
+
+Así mismo hemos resuelto continuar con las tareas de documentación en los diferentes apartados de nuestro proyecto AnalizAr.
 
 ## Review Sprint 2
 
